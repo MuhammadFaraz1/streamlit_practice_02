@@ -22,7 +22,7 @@ This project brings together **28 Streamlit building blocks**:
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/MuhammadFaraz1/streamlit_practice_02.git
 cd your-repo-name
 ```
 
